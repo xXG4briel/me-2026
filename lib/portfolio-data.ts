@@ -4,7 +4,7 @@ export type Bilingual<T> = { en: T; pt: T };
 // ─── Personal Info ────────────────────────────────────────────────────────────
 export const personal = {
   name: "Gabriel Nicodemus",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/me-2026/resume.pdf",
   social: {
     github: "https://github.com/xXG4briel",
     linkedin: "https://www.linkedin.com/in/gabriel-nicodemus",
