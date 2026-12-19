@@ -1,5 +1,6 @@
 "use client";
 
+import { Download } from "lucide-react";
 import NavLink from "@/components/ui/NavLink";
 import SocialLinks from "@/components/ui/SocialLinks";
 import { useLanguage } from "@/lib/i18n";
@@ -32,6 +33,18 @@ export default function LeftPanel({ activeSection }: LeftPanelProps) {
           <p className="text-sm text-secondary leading-relaxed max-w-xs">
             {t.tagline}
           </p>
+          <a
+            href={personal.resumeUrl}
+            download={personal.resumeFileName}
+            className="group mt-7 inline-flex items-center gap-2 rounded bg-primary px-5 py-3 text-sm font-medium text-bg hover:bg-white transition-colors duration-200 cursor-none"
+          >
+            {t.downloadResume}
+            <Download
+              size={16}
+              className="group-hover:translate-y-0.5 transition-transform duration-200"
+              aria-hidden="true"
+            />
+          </a>
         </div>
 
         <nav

@@ -25,6 +25,7 @@
   position: fixed;
   pointer-events: none;
   z-index: 9999;
+  mix-blend-mode: difference;
   transform: translate(-50%, -50%);
   transition: opacity 0.2s, transform 0.1s;
 }
@@ -37,6 +38,7 @@
   position: fixed;
   pointer-events: none;
   z-index: 9998;
+  mix-blend-mode: difference;
   transform: translate(-50%, -50%);
   transition: border-color 0.2s, width 0.2s, height 0.2s;
 }

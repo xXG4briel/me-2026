@@ -8,6 +8,7 @@ export type Bilingual<T> = { en: T; pt: T };
 export const personal = {
   name: "Gabriel Nicodemus",
   resumeUrl: "/me-2026/resume.pdf",
+  resumeFileName: "Gabriel-Nicodemus-CV.pdf",
   social: {
     github: "https://github.com/xXG4briel",
     linkedin: "https://www.linkedin.com/in/gabriel-nicodemus",
@@ -23,6 +24,7 @@ export const ui: Bilingual<{
   openMenu: string;
   closeMenu: string;
   viewResume: string;
+  downloadResume: string;
   footer: string;
   langToggle: string;
   viewCode: string;
@@ -40,6 +42,7 @@ export const ui: Bilingual<{
     openMenu: "Open menu",
     closeMenu: "Close menu",
     viewResume: "View full resume",
+    downloadResume: "Download resume",
     footer: "Built with Next.js, Tailwind CSS and SCSS.",
     langToggle: "PT",
     viewCode: "View code",
@@ -57,6 +60,7 @@ export const ui: Bilingual<{
     openMenu: "Abrir menu",
     closeMenu: "Fechar menu",
     viewResume: "Ver currículo completo",
+    downloadResume: "Baixar currículo",
     footer: "Desenvolvido com Next.js, Tailwind CSS e SCSS.",
     langToggle: "EN",
     viewCode: "Ver código",
@@ -78,7 +82,7 @@ export type Paragraph = {
 export const about: Bilingual<Paragraph[]> = {
   en: [
     {
-      before: "I'm a senior software engineer with 5+ years of experience building ",
+      before: "I'm a senior software engineer with almost 6 years of experience building ",
       highlight: "scalable microservices and full-stack solutions",
       after:
         " with .NET, Node.js and AWS, from the API to the React interface.",
@@ -98,7 +102,7 @@ export const about: Bilingual<Paragraph[]> = {
   ],
   pt: [
     {
-      before: "Sou engenheiro de software sênior, com mais de 5 anos de experiência construindo ",
+      before: "Sou engenheiro de software sênior, com quase 6 anos de experiência construindo ",
       highlight: "microsserviços escaláveis e soluções full stack",
       after:
         " com .NET, Node.js e AWS, da API à interface em React.",

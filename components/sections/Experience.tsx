@@ -29,11 +29,11 @@ export default function Experience() {
       <div className="mt-8">
         <a
           href={personal.resumeUrl}
-          className="inline-flex items-center gap-1 text-sm text-primary hover:text-accent transition-colors duration-200 group cursor-none"
+          className="group inline-flex items-center gap-2 rounded border border-secondary px-5 py-3 text-sm font-medium text-primary hover:border-primary hover:bg-surface transition-colors duration-200 cursor-none"
         >
           {t.viewResume}
           <ArrowUpRight
-            size={14}
+            size={16}
             className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200"
             aria-hidden="true"
           />
