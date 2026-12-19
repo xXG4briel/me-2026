@@ -8,7 +8,7 @@ import { personal, ui } from "@/lib/portfolio-data";
 const navItems = [
   { href: "about", label: "About" },
   { href: "experience", label: "Experience" },
-  { href: "projects", label: "Projects" },
+  { href: "personal-projects", label: "Personal Projects" },
 ];
 
 interface LeftPanelProps {
